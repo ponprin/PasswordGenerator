@@ -1,0 +1,13 @@
+# Собрать проект
+go build -o passgen.exe cmd/main.go
+
+# Сгенерировать один пароль
+./passgen
+go run cmd/main.go
+# Сгенерировать несколько паролей
+./passgen --count=5 --length=16
+
+# Пароль только из букв
+./passgen --numbers=false --symbols=false
+
+./passgen --length=20 --exclude-similar=true 
